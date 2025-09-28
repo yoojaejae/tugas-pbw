@@ -1,0 +1,176 @@
+/* ===== STYLE UMUM ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(270deg, #ffe6eb, #ffb6c1, #ffffff, #ffd6e8);
+  background-size: 400% 400%;
+  animation: lightning 10s ease infinite;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Animasi lightning */
+@keyframes lightning {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== NAVIGASI ===== */
+nav {
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+  color: #e91e63;
+  border-bottom: 2px solid #e91e63;
+  padding-bottom: 3px;
+}
+
+/* ===== KONTEN (PROFILE CARD) ===== */
+.container {
+  max-width: 900px;        /* kotak melebar */
+  margin: 50px auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Foto profil bulat */
+.container img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid #ff4b6e;
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(233, 30, 99, 0.4);
+}
+
+/* Nama */
+.container h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* NPM */
+.container p strong {
+  display: inline-block;
+  margin-right: 5px;
+}
+
+/* Deskripsi */
+.container p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+/* ===== TABEL ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #e91e63;
+  color: white;
+}
+
+table tr {
+  transition: background 0.3s, transform 0.2s;
+}
+
+table tr:hover {
+  background: #fce4ec;
+  transform: scale(1.01);
+}
+
+/* ===== LIST ===== */
+.wishlist {
+  list-style: square;
+  text-align: left;
+  padding-left: 20px;
+}
+
+/* ===== NEXT BUTTON ===== */
+.next-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #ff4b6e, #ff7eb3);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+  background: linear-gradient(45deg, #ff7eb3, #ff4b6e);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #e91e63;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
